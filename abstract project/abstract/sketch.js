@@ -50,7 +50,7 @@ function setup() {
   // init shape
   centerX = width / 2;
   centerY = height / 2;
-  var angle = radians(360 / formResolution);
+  const angle = radians(360 / formResolution);
   for (var i = 0; i < formResolution; i++) {
     x.push(cos(angle * i) * initRadius);
     y.push(sin(angle * i) * initRadius);
@@ -70,7 +70,7 @@ noFill()
 
     translate (centerX, centerY)
     beginShape()
-    curveVertex(x[x.length-1], y[x.length-1])
+    curveVertex(x[x.length-1], y[y.length-1])
     
     for(let point=0; point<x.length; point++){
         console.log(point)
