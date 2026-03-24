@@ -3,22 +3,31 @@ let x = []; //we are going to store the angle points in two empty arrays
 let y = [];
 
 function setup() {
-  createCanvas(1000, 1000);
+  createCanvas(500, 500);
 
-  let angle = radians(360 / 5); //the amount of angles we want being split into angles with 360, at the moment we can leave it hard coded
-  for (let i = 0; i < 5; i++) {
+  let angle = radians(360 / 6); //the amount of angles we want being split into angles with 360, at the moment we can leave it hard coded
+  for (let i = 0; i < 6; i++) {
     x.push(cos(angle * i) * radius); //pushing the points into the empty arrays using push
     y.push(sin(angle * i) * radius);
   }
+  strokeWeight(0.1)
 }
 
 function draw() {
   noFill()
 
-  translate(500,500)
+  translate(250,250)
 
   beginShape()
-  endShape()
+
+  curveVertex(x[x.length-1], y[y.length-1]) //curved vertexes must have 4 vertexes in order to complete the line and this shape is not exception, two more vertexes have to be added to the end or the shape will not be complete
+  for(let i=0; i<x.length; i++){
+      curveVertex(x[i], y[i])
+  }
+  curveVertex(x[0], y[0])
+  curveVertex(x[1], y[1])
+  
+  endShape() //CLOSE is normally used to close or end of shapes however for this it does not work as intended because it is not a curved vertex
 
   
   // beginShape();
