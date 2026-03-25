@@ -16,8 +16,9 @@ function setup() {
 function draw() {
   noFill()
 
-  translate(250,250)
+  translate(250,250) //hard coded position
 
+  //draw the shape while using a for each loop
   beginShape()
 
   curveVertex(x[x.length-1], y[y.length-1]) //curved vertexes must have 4 vertexes in order to complete the line and this shape is not exception, two more vertexes have to be added to the end or the shape will not be complete

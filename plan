@@ -1,5 +1,5 @@
-Stage 1: Make simple, hsrdcoded version of the original code.
-Stage 2: Add the key or mouse pressed stuff like a screenshot or creating a new shaep by clicking your mouse.
+Stage 1: Make simple, hardcoded version of the original code that just draws the shape.
+Stage 2: Add stuff like the mouse following.
 Stage 3: Make the code flexible. Stuff like variables or not hard coding the size of the canvas or adding translates.
-Stage 4: Split code into seperate classeslike the loop for the shape.
+Stage 4: Split code into seperate classes like the loop for the shape.
 Stage 5: Make more stuff for the mouse or key pressed, like the shape changs colour or the shape distorts faster.
