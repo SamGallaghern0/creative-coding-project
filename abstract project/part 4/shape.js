@@ -7,11 +7,11 @@ class Shape {
         this.y = [];
         this.posX;
         this.posY;
-        this.mX = _mX;
-        this.mY = _mY;
+        this.mX = _mX;  //put all variables in this constructor using this. 
+        this.mY = _mY;  //this. is similar to let but it is used in a class.
     }
 
-    drawShape(){
+    drawShape(){ //this function is being used so that the class only has to call this one in the draw function
         this.getAngle();
         this.makeShape();
     }
