@@ -18,7 +18,7 @@ class Shape {
     }
 
     drawShape(_mX, _mY){ //this function is being used so that the class only has to call this one in the draw function
-        this.mX = mouseX;
+        this.mX = mouseX; //define mouseX and mouseY here because drawShape is drawn in the draw function
         this.mY = mouseY;
         this.getAngle();
         this.makeShape();
