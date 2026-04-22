@@ -16,7 +16,7 @@ class Shape {
         this.makeShape();
     }
 
-    getAngle(){
+    getAngle(){ //create function called getAngle because there is no setup function in the class.
         this.posX = width/2;
         this.posY = height/2;
 
