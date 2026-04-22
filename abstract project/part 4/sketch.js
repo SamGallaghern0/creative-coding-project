@@ -7,5 +7,5 @@ function setup() {
 } //shape can be set here like the radius, amount of angles or how fast it distorts.
 
 function draw() {
-  shape.drawShape(); //you must also draw the class in the draw function.
+  shape.drawShape(mouseX, mouseY); //you must also draw the class in the draw function.
 }

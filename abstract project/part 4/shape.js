@@ -5,26 +5,26 @@ class Shape {
         this.radius = _radius;
         this.x = [];
         this.y = [];
-        this.posX;
-        this.posY;
+        this.posX = width/2;
+        this.posY = height/2;
         this.mX = _mX;  //put all variables in this constructor using this. 
         this.mY = _mY;  //this. is similar to let but it is used in a class.
+
+        let angle = radians(360 / this.numOfPoints); //angle must be defined here so that a ghost circle is not drawn repeatedly
+        for (let i = 0; i < this.numOfPoints; i++) { //must be in constructor so it can be run once
+            this.x.push(cos(angle * i) * this.radius); //if it was in the getAngle it would redraw the circle constantly as it would reset back to the base shape
+            this.y.push(sin(angle * i) * this.radius);
+        }
     }
 
-    drawShape(){ //this function is being used so that the class only has to call this one in the draw function
+    drawShape(_mX, _mY){ //this function is being used so that the class only has to call this one in the draw function
+        this.mX = mouseX;
+        this.mY = mouseY;
         this.getAngle();
         this.makeShape();
     }
 
     getAngle(){ //create function called getAngle because there is no setup function in the class.
-        this.posX = width/2;
-        this.posY = height/2;
-
-        let angle = radians(360 / this.numOfPoints);
-        for (let i = 0; i < this.numOfPoints; i++) {
-            this.x.push(cos(angle * i) * this.radius);
-            this.y.push(sin(angle * i) * this.radius);
-        }
         strokeWeight(0.1)
     }
 
