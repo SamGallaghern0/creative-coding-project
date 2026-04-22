@@ -1,4 +1,4 @@
-let radius = 100; //how big we want the shaep as a variable
+let radius = 100; //how big we want the shape as a variable
 let x = []; //we are going to store the angle points in two empty arrays
 let y = [];
 
