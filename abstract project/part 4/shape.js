@@ -28,7 +28,7 @@ class Shape {
         strokeWeight(0.1)
     }
 
-    makeShape(){
+    makeShape(){ //put the code from draw into this function because there is no draw function
         noFill()
         this.posX += (this.mX - this.posX) * 0.01;
         this.posY += (this.mY - this.posY) * 0.01; //mouseX and mouseY do not work by default in custom classes and only do so in draw because draw has a loop on by default
