@@ -1,5 +1,5 @@
 class Shape {
-    constructor(_stepSize, _numOfPoints, _radius, _mX, _mY){
+    constructor(_stepSize, _numOfPoints, _radius, _mX, _mY){ //some variables can be defined when creating a new class in the sketch such as the number of points
         this.stepSize = _stepSize;
         this.numOfPoints = _numOfPoints;
         this.radius = _radius;
